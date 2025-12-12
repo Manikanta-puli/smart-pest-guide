@@ -1,0 +1,159 @@
+{
+  "identity": {
+    "name": "E1",
+    "role": "The Anti-AI Designer",
+    "mission": "Create a 'Smart Pest Guide' that feels organic, trustworthy, and scientifically advanced, avoiding generic SaaS tropes.",
+    "tone": "Organic Tech",
+    "principles": [
+      "Fusion: Agriculture x Modern SaaS",
+      "Emotion: Trust & Growth",
+      "Content: Data-rich but digestible",
+      "Visuals: Cream backgrounds, lush greens, rounded organic shapes"
+    ]
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Outfit, sans-serif",
+      "body": "Manrope, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "weights": {
+      "headings": "600 (SemiBold) or 700 (Bold)",
+      "body": "400 (Regular) or 500 (Medium)"
+    },
+    "sizes": {
+      "h1": "text-4xl md:text-6xl tracking-tight",
+      "h2": "text-3xl md:text-4xl tracking-tight",
+      "h3": "text-2xl md:text-3xl",
+      "body": "text-base md:text-lg leading-relaxed"
+    },
+    "installation": "Import fonts via Google Fonts in index.css: @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Outfit:wght@400;500;700&display=swap');"
+  },
+  "colors": {
+    "palette": {
+      "background": {
+        "hex": "#faf7f2",
+        "hsl": "36 33% 96%",
+        "usage": "Global background (Cream)"
+      },
+      "foreground": {
+        "hex": "#1b4332",
+        "hsl": "155 42% 18%",
+        "usage": "Main text (Deep Forest Green)"
+      },
+      "primary": {
+        "hex": "#2d6a4f",
+        "hsl": "154 41% 29%",
+        "usage": "Primary buttons, active states (Emerald)"
+      },
+      "secondary": {
+        "hex": "#d8f3dc",
+        "hsl": "130 56% 90%",
+        "usage": "Secondary buttons, backgrounds (Pale Mint)"
+      },
+      "accent": {
+        "hex": "#95d5b2",
+        "hsl": "147 41% 71%",
+        "usage": "Icons, highlights (Sage)"
+      },
+      "destructive": {
+        "hex": "#e63946",
+        "hsl": "354 78% 56%",
+        "usage": "Disease detection, errors"
+      },
+      "warning": {
+        "hex": "#fb8500",
+        "hsl": "32 100% 49%",
+        "usage": "Severity indicators"
+      },
+      "card": {
+        "hex": "#ffffff",
+        "hsl": "0 0% 100%",
+        "usage": "Card backgrounds (White for contrast on cream)"
+      }
+    },
+    "tailwind_config_override": {
+      "background": "hsl(36 33% 96%)",
+      "foreground": "hsl(155 42% 18%)",
+      "primary": "hsl(154 41% 29%)",
+      "primary-foreground": "hsl(0 0% 100%)",
+      "card": "hsl(0 0% 100%)",
+      "card-foreground": "hsl(155 42% 18%)",
+      "border": "hsl(147 41% 71%)",
+      "radius": "1rem"
+    }
+  },
+  "layout": {
+    "spacing": {
+      "container_padding": "p-6 md:p-12",
+      "section_gap": "gap-8 md:gap-16",
+      "card_padding": "p-6"
+    },
+    "border_radius": {
+      "default": "rounded-2xl",
+      "button": "rounded-full",
+      "card": "rounded-3xl"
+    },
+    "shadows": {
+      "card": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+      "button": "shadow-[0_4px_14px_0_rgb(45,106,79,0.39)]"
+    },
+    "grids": {
+      "dashboard": "grid grid-cols-1 md:grid-cols-12 gap-6",
+      "features": "grid grid-cols-1 md:grid-cols-3 gap-8"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-white hover:bg-primary/90 rounded-full px-8 py-6 text-lg font-medium shadow-lg transition-all hover:-translate-y-1",
+      "secondary": "bg-secondary text-primary hover:bg-secondary/80 rounded-full px-8 py-6 text-lg font-medium transition-all"
+    },
+    "cards": {
+      "base": "bg-white rounded-3xl border border-border/20 shadow-sm hover:shadow-md transition-all duration-300",
+      "weather": "bg-gradient-to-br from-blue-50 to-blue-100 border-blue-200 text-blue-900",
+      "diagnosis": "bg-white border-2 border-dashed border-primary/20 hover:border-primary/50 transition-colors"
+    },
+    "inputs": {
+      "base": "bg-white border-border focus:ring-2 focus:ring-primary/20 rounded-xl h-12 px-4"
+    }
+  },
+  "images": {
+    "hero_bg": {
+      "url": "https://images.unsplash.com/photo-1672414447932-51d63205d812?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwyfHxsdXNoJTIwZ3JlZW4lMjBmYXJtJTIwZmllbGQlMjBzdW5ueXxlbnwwfHx8fDE3NjU1MTA3MzF8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Sunny lush green farm field",
+      "usage": "Hero section background or side image"
+    },
+    "farmer_tablet": {
+      "url": "https://images.pexels.com/photos/5425803/pexels-photo-5425803.jpeg",
+      "alt": "Farmer using tablet in field",
+      "usage": "Feature section or 'How it works'"
+    },
+    "disease_example": {
+      "url": "https://images.unsplash.com/photo-1758648999419-431d2c218770?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwzfHxjbG9zZSUyMHVwJTIwcGxhbnQlMjBsZWFmJTIwZGlzZWFzZXxlbnwwfHx8fDE3NjU1MTA3MzR8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Leaf with disease spots",
+      "usage": "Diagnosis result example"
+    },
+    "weather_icon_sunny": {
+      "url": "https://cdn-icons-png.flaticon.com/512/869/869869.png",
+      "alt": "Sunny weather icon",
+      "usage": "Weather widget (Mockup)"
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. UPDATE TAILWIND CONFIG: You MUST update `tailwind.config.js` to use the HSL values provided in `colors.tailwind_config_override`. This is CRITICAL for the cream theme.",
+    "2. FONT INSTALLATION: Add the Google Fonts import to `src/index.css` immediately.",
+    "3. SHADCN CUSTOMIZATION: When using Shadcn components, override the default `radius` to `1rem` (rounded-2xl) and ensure backgrounds are white, not transparent, to pop against the cream background.",
+    "4. BENTO GRID: For the Results page, use the 'Bento Grid' layout defined in `layout.grids.dashboard`. Weather takes 4 cols, Diagnosis takes 8 cols.",
+    "5. DATA-TESTID: Add `data-testid` to all interactive elements (buttons, inputs, upload zones).",
+    "6. MOCK DATA: Use realistic agricultural data for the weather and diagnosis mockups (e.g., 'Rust', 'Blight', 'Humidity: 65%').",
+    "7. ICONS: Use `lucide-react` for UI icons (Leaf, Cloud, Activity, MapPin).",
+    "8. FAILURE STATE: Implement the 'Auto crop detection' failure state as requested (e.g., 'Crop not recognized, please select manually')."
+  ],
+  "universal_guidelines": [
+    "Do not use generic centered layouts.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Every interaction needs micro-animations.",
+    "Dark colors look good when used independently without gradients.",
+    "Never use AI assistant Emoji characters."
+  ]
+}
